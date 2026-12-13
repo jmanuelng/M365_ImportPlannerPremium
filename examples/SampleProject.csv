@@ -1,0 +1,14 @@
+TaskId,ParentId,Title,Bucket,Labels,Goal,Priority,StartDate,FinishDate,DurationDays,EffortHours,Predecessors,AssigneeUPN,PercentComplete,Notes
+1,,Plan the relaunch,Plan,,,Important,2027-01-11,2027-01-15,,,,,,Phase 1: agree scope and owners.
+1.1,1,Kick-off meeting,Plan,Milestone,,Important,2027-01-11,2027-01-11,1,2,,adele.vance@contoso.com,100,Invite the sponsor and the team.
+1.2,1,Gather requirements,Plan,,,Medium,2027-01-12,2027-01-15,4,12,1.1,adele.vance@contoso.com,0,"Interview 5 stakeholders.
+Record decisions in the plan notes."
+2,,Build the site,Build,,,,2027-01-18,2027-02-05,,,,,,
+2.1,2,Design mockups,Build,Design,Launch on time,Important,2027-01-18,2027-01-22,5,16,1.2,alex.wilber@contoso.com,0,
+2.2,2,Build pages,Build,,,,2027-01-25,2027-02-03,,,,,,
+2.2.1,2.2,Home page,Build,Design,Launch on time,Medium,2027-01-25,2027-01-29,5,20,2.1,alex.wilber@contoso.com,0,
+2.2.2,2.2,Contact page,Build,,Launch on time,Low,2027-02-01,2027-02-03,3,8,2.1,alex.wilber@contoso.com,0,
+2.3,2,Content review,Build,Risk,Quality,Medium,2027-01-25,2027-02-05,10,10,2.1,adele.vance@contoso.com;alex.wilber@contoso.com,0,Check every page for <placeholder> text before go-live.
+3,,Launch,Launch,,,,2027-02-08,2027-02-12,,,,,,
+3.1,3,Go-live,Launch,Milestone;Risk,Launch on time,Urgent,2027-02-08,2027-02-08,1,4,2.2.1;2.2.2;2.3,adele.vance@contoso.com,0,Switch DNS and monitor for 2 hours.
+3.2,3,Retrospective,Launch,,Quality,Low,2027-02-12,2027-02-12,1,2,3.1,,0,"What went well, what to change."

@@ -1,0 +1,25 @@
+# Run output: may contain task names, notes and sign-in names from your file
+planner_import_*/
+run*/
+manifest*.csv
+validation.json
+verify_report.csv
+setup_report.csv
+payloads/
+dryrun/
+logs/
+*.log
+
+# Your own filled workbooks (keep the template and examples)
+*.xlsx
+!templates/PlannerImportTemplate.xlsx
+!examples/SampleProject.xlsx
+~$*.xlsx
+
+# Test and editor output
+testResults.xml
+coverage.xml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
