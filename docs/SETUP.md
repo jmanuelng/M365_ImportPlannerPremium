@@ -16,7 +16,7 @@ The script always signs in **as a person** (a licensed one). This page sets up t
 
 **If you are new to this, use [Option B](#option-b-azure-powershell-no-app-registration) first.** You can always switch to Option A later; nothing you imported depends on how you signed in.
 
-> **About the pictures.** The settings diagrams in this guide are **diagrams**, not screenshots, and say so. The Power Apps picture is a real screenshot with names and IDs replaced by examples. Microsoft renames menus from time to time; where the portal looks different, follow the Microsoft Learn page linked in each step. Places marked **SCREENSHOT TODO** will get real screenshots later.
+> **About the pictures.** The settings diagrams in this guide are **diagrams**, not screenshots, and say so. The Power Apps picture is a real screenshot with names and IDs replaced by examples. Microsoft renames menus from time to time; where the portal looks different, follow the Microsoft Learn page linked in each step.
 
 ## Before you start (both options)
 

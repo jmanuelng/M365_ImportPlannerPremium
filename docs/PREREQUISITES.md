@@ -186,7 +186,9 @@ Choose **one**.
 2. Select the green **Code** button > **Download ZIP**.
 3. Open your **Downloads** folder, right-click the ZIP file > **Extract All...** > choose a simple location such as `C:\Tools` (avoid very long paths) > **Extract**. You get a folder named `M365_ImportPlannerPremium-main`.
 
-> **[SCREENSHOT TODO S-02]** The GitHub repository page with the green Code button and the "Download ZIP" menu item highlighted.
+> **Picture:** the repository page on GitHub with the green **Code** menu open. Click the green **Code** button, then **Download ZIP**. Then unblock and extract the file, as described below.
+>
+> ![GitHub repository page with the Code menu open on Download ZIP](images/github-download-zip.png)
 
 **B. Git** (if you already use it):
 

@@ -22,6 +22,10 @@ First public version.
 - TROUBLESHOOTING: new entry "Plan not in My plans".
 - Fixed from the live test: dates are sent in the plan's own working calendar; link tables without a project lookup are filtered through the plan's tasks; Undo clears renamed labels with an empty name.
 
+### Documentation (2026-12-13, after publishing)
+- Added docs/images/github-download-zip.png (GitHub Code menu open on Download ZIP) in PREREQUISITES and STEP-BY-STEP, replacing the S-02 placeholders.
+- Removed the remaining screenshot placeholders (S-07 is not used).
+
 ### Documentation (2026-12-13, from the screenshot run)
 - Real, redacted screenshots added (admin center licence pane, Developer resources, Planner Board, Grid, Timeline, plan details, delete menu, My plans Privacy column).
 - LICENSES-AND-ACCESS: licence names checked against Microsoft Learn (Planner Plan 1, Planner and Project Plan 3; Plan 5 end of sale 2026-05-01); how a group-assigned licence looks; environment URL versus Web API endpoint (the endpoint now shows `.api` in the host).

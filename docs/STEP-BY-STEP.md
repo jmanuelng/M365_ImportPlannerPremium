@@ -127,7 +127,9 @@ ImportExcel  7.8.10
 2. Select the green **Code** button > **Download ZIP**.
 3. In **File Explorer** open **Downloads**, right-click the ZIP > **Extract All...** > extract to `C:\Tools`.
 
-> **[SCREENSHOT TODO S-02]** GitHub repo page with Code > Download ZIP highlighted.
+> **Picture:** the repository page on GitHub with the green **Code** menu open. Click the green **Code** button, then **Download ZIP**. Then unblock and extract the file, as described below.
+>
+> ![GitHub repository page with the Code menu open on Download ZIP](images/github-download-zip.png)
 
 Now move PowerShell into that folder and remove the "downloaded from the internet" mark from the files. **Use the folder where you extracted it.**
 
@@ -281,7 +283,7 @@ A browser window opens: choose your work account, approve **MFA** on your phone 
 
 **A passkey prompt may appear first.** If your account has a passkey, Microsoft can offer it before anything else (a security key, Windows Hello or a phone). Use it if it works for you. If it does not (for example you are on a phone and the prompt is on another computer), choose a link such as **Use my password** or **Other ways to sign in** (the wording varies) and pick your usual method, for example the Authenticator app number. Any method your organisation allows is fine; the script only needs the sign-in to finish. See also [Sign-in errors](TROUBLESHOOTING.md#sign-in-errors).
 
-> **[SCREENSHOT TODO S-07]** The Microsoft sign-in page opened by Connect-AzAccount (account picker), with all names blurred.
+The Microsoft sign-in page may show an account picker: choose your work account, or enter it if it is not listed.
 
 Check who you are:
 
